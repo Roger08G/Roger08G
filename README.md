@@ -1,7 +1,7 @@
 <!--<img src="./assets/banner-2.png" alt="banner" width="100%" />-->
 
 <br />
-
+<!--
 <p align="center">
   <strong>Blockchain Security Researcher · Rust & TypeScript Developer</strong>
 </p>
@@ -10,7 +10,7 @@
   Construyo herramientas de análisis y auditoría para protocolos blockchain,
   aplicaciones de alto rendimiento y productos seguros y escalables.
 </p>
-
+-->
 <p align="center">
   <img src="https://go-skill-icons.vercel.app/api/icons?i=rust,assembly,solidity,typescript,react,tauri,docker,linux,githuby&theme=dark" alt="My Skills" />
 </p>
