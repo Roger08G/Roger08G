@@ -12,7 +12,9 @@
 </p>
 -->
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=rust,assembly,solidity,typescript,react,tauri,docker,linux,githuby&theme=dark" alt="My Skills" />
+  <img src="https://skillicons.dev/icons?i=rust&amp;theme=dark" alt="Rust" height="48" valign="middle" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets/assembly.svg" alt="Assembly" height="48" valign="middle" />
+  <img src="https://skillicons.dev/icons?i=solidity,typescript,react,tauri,docker,linux,github&amp;theme=dark" alt="Solidity, TypeScript, React, Tauri, Docker, Linux, GitHub" height="48" valign="middle" />
 </p>
 
 <br/>
